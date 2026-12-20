@@ -11,7 +11,7 @@
   ],
   "repository": "github:Arktect-Co/archimate-diagram-engine",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 24"
   },
   "scripts": {
     "test": "mocha --require ts-node/register --require tsconfig-paths/register ./__tests__/**/*.test.ts",
